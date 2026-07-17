@@ -1,11 +1,4 @@
-<p align="center">
-  <a href="https://www.meetiqm.com">
-   <picture>
-     <source media="(prefers-color-scheme: dark)" srcset="docs/_static/gpusim_logo_dark.svg">
-     <img src="docs/_static/gpusim_logo.svg" alt="Logo" width="40%">
-   </picture>
-  </a>
-</p>
+
 
 # GPUSIM QDMI Device
 
