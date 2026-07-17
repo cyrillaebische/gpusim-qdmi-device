@@ -1,0 +1,4 @@
+# Python dependencies for examples/b3_driver_multi_backend.py.
+# Install with: pip install -r examples/requirements.txt
+# (scripts/setup.sh does this automatically inside its venv.)
+pennylane>=0.40
